@@ -28,15 +28,15 @@
       "game_id": "2026_13_DAL_SEA",
       "side": "HOME",
       "team": "SEA",
-      "edge": 0.0,
+      "edge": 0.5,
       "locked": false,
       "manual": false
     },
     {
-      "game_id": "2026_13_BUF_NE",
-      "side": "HOME",
-      "team": "NE",
-      "edge": 0.0,
+      "game_id": "2026_13_SF_NYG",
+      "side": "AWAY",
+      "team": "SF",
+      "edge": 0.5,
       "locked": false,
       "manual": false
     }
@@ -106,7 +106,20 @@
         "NE:+0.0"
       ],
       "projected": 3.0
+    },
+    {
+      "at": "2026-12-05T21:40:50+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "PIT:+1.0",
+        "ARI:+1.0",
+        "DET:+1.0",
+        "SEA:+0.5",
+        "SF:+0.5"
+      ],
+      "projected": 4.0
     }
   ],
-  "last_run": "2026-12-05T12:51:31+00:00"
+  "last_run": "2026-12-05T21:40:50+00:00"
 }
