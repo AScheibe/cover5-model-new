@@ -1,14 +1,6 @@
 {
   "recommended": [
     {
-      "game_id": "2026_13_HOU_PIT",
-      "side": "HOME",
-      "team": "PIT",
-      "edge": 1.0,
-      "locked": false,
-      "manual": false
-    },
-    {
       "game_id": "2026_13_PHI_ARI",
       "side": "HOME",
       "team": "ARI",
@@ -25,17 +17,25 @@
       "manual": false
     },
     {
-      "game_id": "2026_13_SF_NYG",
-      "side": "AWAY",
-      "team": "SF",
-      "edge": 1.0,
+      "game_id": "2026_13_DAL_SEA",
+      "side": "HOME",
+      "team": "SEA",
+      "edge": 0.5,
       "locked": false,
       "manual": false
     },
     {
-      "game_id": "2026_13_DAL_SEA",
-      "side": "HOME",
-      "team": "SEA",
+      "game_id": "2026_13_SF_NYG",
+      "side": "AWAY",
+      "team": "SF",
+      "edge": 0.5,
+      "locked": false,
+      "manual": false
+    },
+    {
+      "game_id": "2026_13_GB_NO",
+      "side": "AWAY",
+      "team": "GB",
       "edge": 0.5,
       "locked": false,
       "manual": false
@@ -132,7 +132,20 @@
         "SEA:+0.5"
       ],
       "projected": 4.5
+    },
+    {
+      "at": "2026-12-06T12:49:48+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "ARI:+1.0",
+        "DET:+1.0",
+        "SEA:+0.5",
+        "SF:+0.5",
+        "GB:+0.5"
+      ],
+      "projected": 3.5
     }
   ],
-  "last_run": "2026-12-06T02:55:44+00:00"
+  "last_run": "2026-12-06T12:49:48+00:00"
 }
