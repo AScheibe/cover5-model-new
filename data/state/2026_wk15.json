@@ -9,6 +9,14 @@
       "manual": false
     },
     {
+      "game_id": "2026_15_SF_LAC",
+      "side": "HOME",
+      "team": "LAC",
+      "edge": 0.5,
+      "locked": false,
+      "manual": false
+    },
+    {
       "game_id": "2026_15_NE_KC",
       "side": "HOME",
       "team": "KC",
@@ -20,14 +28,6 @@
       "game_id": "2026_15_DET_MIN",
       "side": "HOME",
       "team": "MIN",
-      "edge": 0.0,
-      "locked": false,
-      "manual": false
-    },
-    {
-      "game_id": "2026_15_DAL_LA",
-      "side": "HOME",
-      "team": "LA",
       "edge": 0.0,
       "locked": false,
       "manual": false
@@ -80,7 +80,20 @@
         "LV:+0.0"
       ],
       "projected": 1.0
+    },
+    {
+      "at": "2026-12-17T21:43:19+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "NYJ:+1.0",
+        "LAC:+0.5",
+        "KC:+0.0",
+        "MIN:+0.0",
+        "LV:+0.0"
+      ],
+      "projected": 1.5
     }
   ],
-  "last_run": "2026-12-17T16:12:47+00:00"
+  "last_run": "2026-12-17T21:43:19+00:00"
 }
