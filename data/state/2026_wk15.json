@@ -132,7 +132,20 @@
         "MIN:+0.0"
       ],
       "projected": 2.0
+    },
+    {
+      "at": "2026-12-18T20:16:44+00:00",
+      "reason": "market update",
+      "changed": false,
+      "picks": [
+        "LAC:+1.0:L",
+        "NYJ:+1.0",
+        "HOU:+0.5",
+        "KC:+0.0",
+        "MIN:+0.0"
+      ],
+      "projected": 2.0
     }
   ],
-  "last_run": "2026-12-18T14:37:58+00:00"
+  "last_run": "2026-12-18T20:16:44+00:00"
 }
