@@ -17,6 +17,14 @@
       "manual": false
     },
     {
+      "game_id": "2026_15_DET_MIN",
+      "side": "AWAY",
+      "team": "DET",
+      "edge": 1.0,
+      "locked": false,
+      "manual": false
+    },
+    {
       "game_id": "2026_15_JAX_HOU",
       "side": "HOME",
       "team": "HOU",
@@ -28,14 +36,6 @@
       "game_id": "2026_15_CLE_NYG",
       "side": "AWAY",
       "team": "CLE",
-      "edge": 0.5,
-      "locked": false,
-      "manual": false
-    },
-    {
-      "game_id": "2026_15_CIN_CAR",
-      "side": "HOME",
-      "team": "CAR",
       "edge": 0.5,
       "locked": false,
       "manual": false
@@ -249,7 +249,20 @@
         "CAR:+0.5"
       ],
       "projected": 5.0
+    },
+    {
+      "at": "2026-12-20T17:37:44+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "TEN:+3.0",
+        "LAC:+1.0:L",
+        "DET:+1.0",
+        "HOU:+0.5",
+        "CLE:+0.5"
+      ],
+      "projected": 5.5
     }
   ],
-  "last_run": "2026-12-20T15:30:35+00:00"
+  "last_run": "2026-12-20T17:37:44+00:00"
 }
