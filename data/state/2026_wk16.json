@@ -1,6 +1,14 @@
 {
   "recommended": [
     {
+      "game_id": "2026_16_CIN_IND",
+      "side": "AWAY",
+      "team": "CIN",
+      "edge": 1.5,
+      "locked": false,
+      "manual": false
+    },
+    {
       "game_id": "2026_16_HOU_PHI",
       "side": "HOME",
       "team": "PHI",
@@ -28,14 +36,6 @@
       "game_id": "2026_16_NE_NYJ",
       "side": "HOME",
       "team": "NYJ",
-      "edge": 0.5,
-      "locked": false,
-      "manual": false
-    },
-    {
-      "game_id": "2026_16_CIN_IND",
-      "side": "AWAY",
-      "team": "CIN",
       "edge": 0.5,
       "locked": false,
       "manual": false
@@ -132,7 +132,20 @@
         "CIN:+0.5"
       ],
       "projected": 5.0
+    },
+    {
+      "at": "2026-12-25T19:31:50+00:00",
+      "reason": "market update",
+      "changed": false,
+      "picks": [
+        "CIN:+1.5",
+        "PHI:+1.0:L",
+        "DET:+0.5",
+        "NO:+0.5",
+        "NYJ:+0.5"
+      ],
+      "projected": 6.0
     }
   ],
-  "last_run": "2026-12-25T12:57:02+00:00"
+  "last_run": "2026-12-25T19:31:50+00:00"
 }
