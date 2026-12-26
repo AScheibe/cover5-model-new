@@ -33,9 +33,9 @@
       "manual": false
     },
     {
-      "game_id": "2026_16_NE_NYJ",
+      "game_id": "2026_16_SF_KC",
       "side": "HOME",
-      "team": "NYJ",
+      "team": "KC",
       "edge": 0.5,
       "locked": false,
       "manual": false
@@ -184,7 +184,20 @@
         "NYJ:+0.5"
       ],
       "projected": 7.0
+    },
+    {
+      "at": "2026-12-26T18:35:58+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "CIN:+2.5",
+        "PHI:+1.0:L",
+        "DET:+0.5",
+        "NO:+0.5",
+        "KC:+0.5"
+      ],
+      "projected": 7.0
     }
   ],
-  "last_run": "2026-12-26T12:17:21+00:00"
+  "last_run": "2026-12-26T18:35:58+00:00"
 }
