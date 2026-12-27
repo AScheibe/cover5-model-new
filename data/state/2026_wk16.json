@@ -9,19 +9,19 @@
       "manual": false
     },
     {
+      "game_id": "2026_16_ARI_NO",
+      "side": "HOME",
+      "team": "NO",
+      "edge": 1.5,
+      "locked": false,
+      "manual": false
+    },
+    {
       "game_id": "2026_16_HOU_PHI",
       "side": "HOME",
       "team": "PHI",
       "edge": 1.0,
       "locked": true,
-      "manual": false
-    },
-    {
-      "game_id": "2026_16_ARI_NO",
-      "side": "HOME",
-      "team": "NO",
-      "edge": 1.0,
-      "locked": false,
       "manual": false
     },
     {
@@ -33,9 +33,9 @@
       "manual": false
     },
     {
-      "game_id": "2026_16_TB_ATL",
-      "side": "AWAY",
-      "team": "TB",
+      "game_id": "2026_16_JAX_DAL",
+      "side": "HOME",
+      "team": "DAL",
       "edge": 0.5,
       "locked": false,
       "manual": false
@@ -236,7 +236,20 @@
         "TB:+0.5"
       ],
       "projected": 16.0
+    },
+    {
+      "at": "2026-12-27T17:42:45+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "CIN:+2.5:L",
+        "NO:+1.5",
+        "PHI:+1.0:L",
+        "DET:+0.5",
+        "DAL:+0.5"
+      ],
+      "projected": 16.5
     }
   ],
-  "last_run": "2026-12-27T10:55:27+00:00"
+  "last_run": "2026-12-27T17:42:45+00:00"
 }
