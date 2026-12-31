@@ -33,9 +33,9 @@
       "manual": false
     },
     {
-      "game_id": "2026_17_LV_ARI",
+      "game_id": "2026_17_NO_ATL",
       "side": "HOME",
-      "team": "ARI",
+      "team": "ATL",
       "edge": 0.0,
       "locked": false,
       "manual": false
@@ -54,7 +54,20 @@
         "ARI:+0.0"
       ],
       "projected": 0.0
+    },
+    {
+      "at": "2026-12-31T11:51:32+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "GB:+0.0",
+        "NE:+0.0",
+        "CHI:+0.0",
+        "SF:+0.0",
+        "ATL:+0.0"
+      ],
+      "projected": 0.0
     }
   ],
-  "last_run": "2026-12-31T02:06:19+00:00"
+  "last_run": "2026-12-31T11:51:32+00:00"
 }
