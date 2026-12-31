@@ -1,41 +1,41 @@
 {
   "recommended": [
     {
+      "game_id": "2026_17_BUF_MIA",
+      "side": "AWAY",
+      "team": "BUF",
+      "edge": 1.0,
+      "locked": false,
+      "manual": false
+    },
+    {
+      "game_id": "2026_17_MIN_NYJ",
+      "side": "HOME",
+      "team": "NYJ",
+      "edge": 1.0,
+      "locked": false,
+      "manual": false
+    },
+    {
+      "game_id": "2026_17_BAL_CIN",
+      "side": "AWAY",
+      "team": "BAL",
+      "edge": 1.0,
+      "locked": false,
+      "manual": false
+    },
+    {
+      "game_id": "2026_17_IND_CLE",
+      "side": "HOME",
+      "team": "CLE",
+      "edge": 0.5,
+      "locked": false,
+      "manual": false
+    },
+    {
       "game_id": "2026_17_HOU_GB",
       "side": "HOME",
       "team": "GB",
-      "edge": 0.0,
-      "locked": false,
-      "manual": false
-    },
-    {
-      "game_id": "2026_17_DEN_NE",
-      "side": "HOME",
-      "team": "NE",
-      "edge": 0.0,
-      "locked": false,
-      "manual": false
-    },
-    {
-      "game_id": "2026_17_DET_CHI",
-      "side": "HOME",
-      "team": "CHI",
-      "edge": 0.0,
-      "locked": false,
-      "manual": false
-    },
-    {
-      "game_id": "2026_17_PHI_SF",
-      "side": "HOME",
-      "team": "SF",
-      "edge": 0.0,
-      "locked": false,
-      "manual": false
-    },
-    {
-      "game_id": "2026_17_NO_ATL",
-      "side": "HOME",
-      "team": "ATL",
       "edge": 0.0,
       "locked": false,
       "manual": false
@@ -67,7 +67,20 @@
         "ATL:+0.0"
       ],
       "projected": 0.0
+    },
+    {
+      "at": "2026-12-31T19:25:12+00:00",
+      "reason": "market update",
+      "changed": true,
+      "picks": [
+        "BUF:+1.0",
+        "NYJ:+1.0",
+        "BAL:+1.0",
+        "CLE:+0.5",
+        "GB:+0.0"
+      ],
+      "projected": 3.5
     }
   ],
-  "last_run": "2026-12-31T11:51:32+00:00"
+  "last_run": "2026-12-31T19:25:12+00:00"
 }
